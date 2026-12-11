@@ -1,0 +1,223 @@
+---
+# Ansible playbook: provision a VPS to build the Cromite System WebView.
+#
+# Deliberately light: Docker + git + swap + a build user. NO Jenkins/Forgejo/CI
+# server — the build is driven by hand from CROMITE_WEBVIEW_RUNBOOK.md.
+#
+# Usage:
+#   1) Put your host in group build_servers of an inventory (copy
+#      inventory.ini.example to inventory.ini):
+#        [build_servers]
+#        chromium-builder ansible_host=1.2.3.4 ansible_user=ubuntu
+#   2) ansible-playbook -i inventory.ini cromite-webview-vps.yml
+#
+# Target OS: Ubuntu 22.04 LTS (matches Cromite's build-deps base image; use 22.04
+# to avoid surprises). x86_64 only.
+#
+# Override vars with -e, e.g.:
+#   ansible-playbook -i inventory.ini cromite-webview-vps.yml \
+#       -e build_user=cromite -e swap_size_gb=48 -e docker_data_root=/mnt/big/docker
+
+- name: Provision Cromite build VPS
+  hosts: build_servers
+  become: true
+  vars:
+    build_user: cromite          # non-root user that runs docker/builds
+    swap_size_gb: 48             # Chromium LINK needs lots of RAM; swap covers < 64 GB RAM hosts. 0 = skip.
+    docker_data_root: ""         # set to a path on your BIG disk (>= 300 GB), e.g. /mnt/data/docker. "" = default /var/lib/docker.
+    min_free_disk_gb: 300        # advisory check only
+
+  tasks:
+    - name: Assert x86_64
+      ansible.builtin.assert:
+        that: ansible_facts.architecture == "x86_64"
+        fail_msg: "Chromium builds require x86_64."
+
+    - name: Warn if Ubuntu is not 22.04
+      ansible.builtin.debug:
+        msg: "WARNING: distro is {{ ansible_facts.distribution }} {{ ansible_facts.distribution_version }}; 22.04 is recommended."
+      when: not (ansible_facts.distribution == "Ubuntu" and ansible_facts.distribution_version == "22.04")
+
+    # The host may answer IPv6 DNS records without working IPv6 connectivity.
+    # Tools without "happy eyeballs" (Python's urllib in get_url, git, gclient)
+    # then wait for each IPv6 address to time out. Prefer IPv4 in getaddrinfo.
+    - name: Prefer IPv4 over IPv6
+      ansible.builtin.lineinfile:
+        path: /etc/gai.conf
+        line: "precedence ::ffff:0:0/96  100"
+        create: true
+        mode: "0644"
+
+    - name: Base packages
+      ansible.builtin.apt:
+        name: [ca-certificates, curl, gnupg, git, rsync, jq, unzip, python3, python3-debian, wiggle, dos2unix, tmux, htop]
+        update_cache: true
+        state: present
+
+    # ---- Docker CE (official repo) ----
+    - name: Docker apt keyring dir
+      ansible.builtin.file:
+        path: /etc/apt/keyrings
+        state: directory
+        mode: "0755"
+
+    - name: Add Docker GPG key
+      ansible.builtin.get_url:
+        url: https://download.docker.com/linux/ubuntu/gpg
+        dest: /etc/apt/keyrings/docker.asc
+        mode: "0644"
+        timeout: 30
+      register: docker_key
+      until: docker_key is succeeded
+      retries: 3
+      delay: 5
+
+    - name: Add Docker apt repo
+      ansible.builtin.deb822_repository:
+        name: docker
+        types: deb
+        uris: https://download.docker.com/linux/ubuntu
+        suites: "{{ ansible_facts.distribution_release }}"
+        components: stable
+        architectures: amd64
+        signed_by: /etc/apt/keyrings/docker.asc
+        state: present
+
+    - name: Install Docker Engine + Buildx + Compose
+      ansible.builtin.apt:
+        name: [docker-ce, docker-ce-cli, containerd.io, docker-buildx-plugin, docker-compose-plugin]
+        update_cache: true
+        state: present
+
+    # ---- Docker data-root on the big disk (optional) ----
+    - name: Point Docker data-root at the big disk
+      when: docker_data_root | length > 0
+      block:
+        - name: Ensure data-root dir exists
+          ansible.builtin.file:
+            path: "{{ docker_data_root }}"
+            state: directory
+            mode: "0711"
+        # containerd-snapshotter false: use the classic overlay2 image store.
+        # The containerd store (default on fresh Docker 29+ installs) compresses
+        # and stores each layer twice; for the ~80 GB Chromium layer that took
+        # 90 minutes, doubled the disk use and failed with "content digest ...
+        # not found" at the end of the export.
+        - name: Write /etc/docker/daemon.json
+          ansible.builtin.copy:
+            dest: /etc/docker/daemon.json
+            mode: "0644"
+            content: |
+              {
+                "data-root": "{{ docker_data_root }}",
+                "features": { "buildkit": true, "containerd-snapshotter": false }
+              }
+          notify: Restart docker
+
+    - name: Enable BuildKit globally (when no custom daemon.json)
+      when: docker_data_root | length == 0
+      ansible.builtin.copy:
+        dest: /etc/docker/daemon.json
+        mode: "0644"
+        content: |
+          { "features": { "buildkit": true, "containerd-snapshotter": false } }
+      notify: Restart docker
+
+    - name: Enable + start Docker
+      ansible.builtin.systemd:
+        name: docker
+        enabled: true
+        state: started
+
+    # ---- Build user ----
+    - name: Create build user
+      ansible.builtin.user:
+        name: "{{ build_user }}"
+        shell: /bin/bash
+        groups: docker
+        append: true
+        create_home: true
+
+    # The build user has no password: let the SSH keys that already log in as
+    # the connecting user (e.g. ubuntu) log in as the build user too.
+    - name: SSH directory for build user
+      ansible.builtin.file:
+        path: "/home/{{ build_user }}/.ssh"
+        state: directory
+        owner: "{{ build_user }}"
+        group: "{{ build_user }}"
+        mode: "0700"
+
+    - name: Authorize the connecting user's SSH keys for the build user
+      ansible.builtin.copy:
+        src: "{{ '/root' if ansible_user == 'root' else '/home/' + ansible_user }}/.ssh/authorized_keys"
+        dest: "/home/{{ build_user }}/.ssh/authorized_keys"
+        remote_src: true
+        owner: "{{ build_user }}"
+        group: "{{ build_user }}"
+        mode: "0600"
+
+    # ---- Swap (RAM backstop for linking) ----
+    - name: Create swapfile
+      when: swap_size_gb | int > 0
+      block:
+        - name: Allocate swapfile
+          ansible.builtin.command: "fallocate -l {{ swap_size_gb }}G /swapfile.cromite"
+          args:
+            creates: /swapfile.cromite
+        - name: Permissions on swapfile
+          ansible.builtin.file:
+            path: /swapfile.cromite
+            mode: "0600"
+        - name: Check active swap
+          ansible.builtin.command: swapon --show=NAME --noheadings
+          register: swap_active
+          changed_when: false
+        - name: mkswap
+          ansible.builtin.command: mkswap /swapfile.cromite
+          when: "'/swapfile.cromite' not in swap_active.stdout_lines"
+        - name: Enable swap at boot
+          ansible.builtin.lineinfile:
+            path: /etc/fstab
+            line: "/swapfile.cromite none swap sw 0 0"
+            state: present
+        - name: swapon
+          ansible.builtin.command: swapon /swapfile.cromite
+          when: "'/swapfile.cromite' not in swap_active.stdout_lines"
+
+    # ---- Kernel tunables that help large builds ----
+    # Written as a sysctl.d file with builtin modules: the sysctl module lives in
+    # the ansible.posix collection, whose current release prints deprecation warnings.
+    - name: sysctl for large builds
+      ansible.builtin.copy:
+        dest: /etc/sysctl.d/90-cromite-build.conf
+        mode: "0644"
+        content: |
+          vm.max_map_count = 524288
+          vm.swappiness = 10
+      register: sysctl_conf
+
+    - name: Apply sysctl settings
+      ansible.builtin.command: sysctl --system
+      when: sysctl_conf.changed
+
+    - name: Advisory free-disk check
+      ansible.builtin.shell: "df -BG --output=avail {{ docker_data_root if (docker_data_root | length > 0) else '/var/lib/docker' }} | tail -1 | tr -dc '0-9'"
+      register: avail_gb
+      changed_when: false
+      failed_when: false
+
+    - name: Warn if disk looks small
+      ansible.builtin.debug:
+        msg: "WARNING: only {{ avail_gb.stdout }} GB free where Docker stores data; need >= {{ min_free_disk_gb }} GB."
+      when: avail_gb.stdout | int < min_free_disk_gb | int
+
+    - name: Done
+      ansible.builtin.debug:
+        msg: "Provisioned. SSH in as '{{ build_user }}' and follow CROMITE_WEBVIEW_RUNBOOK.md."
+
+  handlers:
+    - name: Restart docker
+      ansible.builtin.systemd:
+        name: docker
+        state: restarted

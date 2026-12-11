@@ -1,0 +1,4 @@
+[submodule "cromite"]
+	path = cromite
+	url = https://github.com/Tenshi18/cromite.git
+	branch = webview158

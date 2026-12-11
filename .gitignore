@@ -1,0 +1,56 @@
+# Downloaded Chromium sources
+/reference/
+/chromium/
+/chromium-src/
+/depot_tools/
+
+# Build artifacts
+/out/
+/artifacts/
+*.apk
+*.apks
+*.aab
+*.so
+
+# Temporary files
+/cache/
+/tmp/
+/logs/
+*.log
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Credentials and signing keys
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.key
+*.p12
+
+# Ansible
+*.retry
+.ansible/
+.ansible-lint-cache/
+
+# Private inventory
+/ansible/inventory.ini
+/ansible/inventory.local.ini
+/ansible/inventory.local.yml
+
+# Ansible Vault passwords
+.vault_pass
+.vault_password
+vault-password*
+vault_password*
+
+###
+/workspace/
+/.cache/
+/docs/

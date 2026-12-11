@@ -1,0 +1,14 @@
+{
+ "original_base_commit": "b6aba644ccff0adc0acaa315c416dac9149fa861",
+ "target_base_commit": "82902ddc75b9916fce5e0c9631468f9dc1976417",
+ "original_files": 2381,
+ "target_files": 2371,
+ "replay_applied": 331,
+ "replay_total": 331,
+ "replay_failures": [],
+ "trial_summary": {
+  "clean": 148,
+  "conflict": 152,
+  "merged": 31
+ }
+}

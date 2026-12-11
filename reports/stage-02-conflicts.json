@@ -1,0 +1,3887 @@
+{
+ "method": "git merge-tree --merge-base=<original base> target replayed (whole series at once)",
+ "merge_tree": "fbc2defa2f5592ccc2780fc87ab469baaa226d47",
+ "files": [
+  {
+   "path": "DEPS",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    324
+   ]
+  },
+  {
+   "path": "android_webview/glue/java/src/com/android/webview/chromium/WebViewChromiumAwInit.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    103
+   ]
+  },
+  {
+   "path": "android_webview/glue/java/src/com/android/webview/chromium/WebViewChromiumFactoryProvider.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    103
+   ]
+  },
+  {
+   "path": "android_webview/java/src/org/chromium/android_webview/common/ProductionSupportedFlagList.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    186,
+    281
+   ]
+  },
+  {
+   "path": "android_webview/nonembedded/java/AndroidManifest.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    73
+   ]
+  },
+  {
+   "path": "android_webview/support_library/java/src/org/chromium/support_lib_glue/SupportLibWebViewChromiumFactory.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    121
+   ]
+  },
+  {
+   "path": "base/allocator/partition_alloc_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    299,
+    314
+   ]
+  },
+  {
+   "path": "base/android/content_uri_utils.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    51
+   ]
+  },
+  {
+   "path": "base/android/java/src/org/chromium/base/DeviceInfo.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "cc/trees/layer_tree_host_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148,
+    291
+   ]
+  },
+  {
+   "path": "chrome/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    189
+   ]
+  },
+  {
+   "path": "chrome/android/BUILD.gn",
+   "kind": "content",
+   "hunks": 6,
+   "patch_orders": [
+    7,
+    12,
+    15,
+    18,
+    60,
+    79,
+    123,
+    136,
+    257,
+    305,
+    326,
+    327,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/chrome_java_resources.gni",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    7,
+    55,
+    79,
+    100,
+    112,
+    117,
+    149,
+    162,
+    262,
+    274
+   ]
+  },
+  {
+   "path": "chrome/android/chrome_java_sources.gni",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    7,
+    15,
+    55,
+    79,
+    80,
+    100,
+    112,
+    117,
+    136,
+    149,
+    162,
+    182,
+    262,
+    309,
+    326
+   ]
+  },
+  {
+   "path": "chrome/android/chrome_public_apk_tmpl.gni",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    10,
+    22,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/features/keyboard_accessory/internal/java/src/org/chromium/chrome/browser/keyboard_accessory/ManualFillingMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    7
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/res/values/dimens.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/CloseAllTabsDialog.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    109
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabGridDialogCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabGridDialogMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    101,
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabListCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148,
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabListEditorCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabListEmptyCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabListMediator.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/TabUiFeatureUtilities.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/vertical_tabs/TabVerticalViewBinder.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/features/tab_ui/java/src/org/chromium/chrome/browser/tasks/tab_management/vertical_tabs/VerticalTabListCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    242
+   ]
+  },
+  {
+   "path": "chrome/android/java/AndroidManifest.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    7,
+    15,
+    53,
+    117,
+    128,
+    176,
+    187,
+    222,
+    248,
+    315,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/res/xml/main_preferences.xml",
+   "kind": "content",
+   "hunks": 8,
+   "patch_orders": [
+    7,
+    79,
+    112,
+    123,
+    136,
+    148,
+    222,
+    274,
+    282,
+    304,
+    327,
+    329
+   ]
+  },
+  {
+   "path": "chrome/android/java/res/xml/privacy_preferences.xml",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    3,
+    11,
+    55,
+    57,
+    58,
+    59,
+    61,
+    116,
+    158,
+    162,
+    182,
+    228,
+    242,
+    262,
+    293,
+    299
+   ]
+  },
+  {
+   "path": "chrome/android/java/res_app/layout/main_forked_with_secondary_ui_container.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/ChromeTabbedActivity.java",
+   "kind": "content",
+   "hunks": 9,
+   "patch_orders": [
+    18,
+    46,
+    55,
+    57,
+    93,
+    100,
+    108,
+    148,
+    182,
+    246,
+    252,
+    304,
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/IntentHandler.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    117,
+    202
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/KeyboardShortcuts.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    47,
+    111
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/WebSearchDelegate.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39,
+    246
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/accessibility/settings/ChromeAccessibilitySettingsDelegate.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    2,
+    110,
+    148,
+    191
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java",
+   "kind": "content",
+   "hunks": 10,
+   "patch_orders": [
+    46,
+    47,
+    55,
+    93,
+    110,
+    112,
+    113,
+    228,
+    242,
+    291,
+    306,
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/app/tab_activity_glue/ActivityTabWebContentsDelegateAndroid.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    246,
+    309
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/autofill/settings/AutofillAiDelegate.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    69
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/autofill/settings/AutofillPaymentMethodsFragment.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    7,
+    39,
+    47,
+    69
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/autofill/settings/AutofillProfilesFragment.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    7,
+    47
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/LayoutManagerChrome.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/LayoutManagerChromeTablet.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    110,
+    148,
+    299
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/ToolbarSwipeLayout.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/layouts/phone/NewTabAnimationLayout.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110,
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/overlays/strip/StripLayoutHelperManager.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    110,
+    148,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/overlays/strip/StripLayoutUtils.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/compositor/overlays/strip/TabGroupContextMenuCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    101
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/contextmenu/ChromeContextMenuItem.java",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    191
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/contextmenu/ChromeContextMenuPopulator.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    18,
+    55,
+    191,
+    222,
+    306
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/customtabs/BaseCustomTabRootUiCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/customtabs/CustomTabIntentDataProvider.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    55,
+    59,
+    331
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/customtabs/IncognitoCustomTabIntentDataProvider.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    59,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunActivity.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    149
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/firstrun/FirstRunFlowSequencer.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    5,
+    149
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/fullscreen/FullscreenToast.java",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    222
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/gesturenav/HistoryNavigationCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    273
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/gesturenav/SideSlideLayout.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    273
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/init/ChromeBrowserInitializer.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110,
+    112
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/init/ProcessInitializationHandler.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    117,
+    123,
+    290,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/media/PictureInPicture.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    226
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/native_page/NativePageFactory.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    53,
+    55,
+    100
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/net/connectivitydetector/ConnectivityDetector.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    126,
+    192,
+    268
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/new_tab_url/DseNewTabUrlManager.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    24
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/ntp/NewTabPage.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    17,
+    100,
+    148,
+    304,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/ntp/NewTabPageCoordinator.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    100,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/password_manager/PasswordCheckupLauncher.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    136
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/privacy/settings/PrivacyPreferencesManagerImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    112
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/privacy/settings/PrivacySettings.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    3,
+    11,
+    47,
+    57,
+    58,
+    59,
+    61,
+    162,
+    228,
+    262,
+    274
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/recent_tabs/RecentTabsPage.java",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    148
+   ],
+   "series_path": "chrome/android/java/src/org/chromium/chrome/browser/ntp/RecentTabsPage.java",
+   "note": "moved upstream; rename followed by the merge"
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/searchwidget/SearchActivity.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17,
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/searchwidget/SearchActivityLocationBarLayout.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/selection/TextSelectionActionMenuDelegate.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    246
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/FragmentDependencyProvider.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    3,
+    7,
+    55,
+    136,
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/MainSettings.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    7,
+    69,
+    136
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/SettingsActivity.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3,
+    47,
+    79,
+    304
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/SettingsFragmentRegistry.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    136
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/SettingsMenuHelper.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    19,
+    47
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/settings/search/SearchIndexProviderRegistry.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    136,
+    304
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/suggestions/tile/MostVisitedTilesMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    100
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/suggestions/tile/TileRenderer.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    100
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/sync/settings/ManageSyncSettings.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    47,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/TabArchiveSettings.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    282
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/TabContextMenuItemDelegate.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    177,
+    191,
+    246
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/TabImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    69,
+    112,
+    291
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/TabWebContentsObserver.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    309
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/tab_restore/HistoricalTabSaver.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tab/tab_restore/HistoricalTabSaverImpl.java",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/MoreToolsItemBuilder.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    306
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedAppMenuPropertiesDelegate.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    46,
+    47,
+    55,
+    93,
+    108,
+    164,
+    304,
+    306,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tabbed_mode/TabbedRootUiCoordinator.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    17,
+    41,
+    110,
+    129,
+    222,
+    268,
+    273,
+    304,
+    305,
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tabmodel/TabPersistentStoreImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    55,
+    124
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/toolbar/ToolbarManager.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    17,
+    55,
+    148,
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/tracing/settings/DeveloperSettings.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3,
+    248,
+    290,
+    291
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/ui/BottomContainer.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/ui/RootUiCoordinator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17,
+    18,
+    110,
+    246,
+    330
+   ]
+  },
+  {
+   "path": "chrome/android/java/src/org/chromium/chrome/browser/webapps/WebApkInstallService.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/app/settings_strings.grdp",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    182,
+    222,
+    252,
+    262
+   ]
+  },
+  {
+   "path": "chrome/browser/BUILD.gn",
+   "kind": "content",
+   "hunks": 11,
+   "patch_orders": [
+    7,
+    36,
+    39,
+    48,
+    53,
+    80,
+    123,
+    137,
+    143,
+    193,
+    195,
+    222,
+    290,
+    304,
+    325,
+    326,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/about_flags.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    3,
+    28,
+    48,
+    123,
+    137,
+    150,
+    182,
+    193,
+    293,
+    319,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/actor/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/android/browsing_data/browsing_data_bridge.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/android/compositor/scene_layer/tab_strip_scene_layer.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/android/historical_tab_saver.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/android/metrics/uma_session_stats.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/android/ntp/most_visited_sites_bridge.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    71
+   ]
+  },
+  {
+   "path": "chrome/browser/android/preferences/privacy_preferences_manager_impl.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    112,
+    176
+   ]
+  },
+  {
+   "path": "chrome/browser/android/selection/chrome_selection_dropdown_menu_delegate.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/android/tab_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/android/tab_features.h",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/autocomplete/chrome_autocomplete_provider_client.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/autofill/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/autofill/android/java/src/org/chromium/chrome/browser/autofill/settings/options/AutofillOptionsFragment.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    47
+   ]
+  },
+  {
+   "path": "chrome/browser/bookmarks/android/java/src/org/chromium/chrome/browser/bookmarks/BookmarkUtils.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/bookmarks/android/java/src/org/chromium/chrome/browser/bookmarks/TabBookmarker.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    97
+   ]
+  },
+  {
+   "path": "chrome/browser/browser_process.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    79
+   ]
+  },
+  {
+   "path": "chrome/browser/chrome_browser_field_trials.cc",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/chrome_browser_interface_binders_webui.cc",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/chrome_content_browser_client.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    28,
+    39,
+    60,
+    71,
+    72,
+    84,
+    145,
+    178,
+    204,
+    222,
+    256,
+    293,
+    304,
+    329,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/component_updater/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/component_updater/ai_embeddings_component_installer.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/composeplate/android/java/src/org/chromium/chrome/browser/composeplate/ComposeplateUtils.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/device_api/device_service_impl.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    294
+   ]
+  },
+  {
+   "path": "chrome/browser/enterprise/connectors/device_trust/key_management/browser/commands/win_key_rotation_command.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/BUILD.gn",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    39,
+    328,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/experimental_actor/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/experimental_ai_data/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/experimental_ai_data/experimental_ai_data_api.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/identity/identity_get_auth_token_function.cc",
+   "kind": "content",
+   "hunks": 6,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/identity/identity_get_auth_token_function.h",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/identity/web_auth_flow.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/identity/web_auth_flow.h",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/api/settings_private/prefs_util.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    61,
+    162,
+    182,
+    262,
+    329
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/extension_management.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    243,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/extensions/updater/extension_updater.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    243
+   ]
+  },
+  {
+   "path": "chrome/browser/feedback/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39,
+    223
+   ]
+  },
+  {
+   "path": "chrome/browser/file_system_access/chrome_file_system_access_permission_context.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    317
+   ]
+  },
+  {
+   "path": "chrome/browser/finds/core/finds_tab_helper.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/first_party_sets/first_party_sets_policy_service.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    60
+   ]
+  },
+  {
+   "path": "chrome/browser/flag-metadata.json",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    56,
+    87,
+    96
+   ]
+  },
+  {
+   "path": "chrome/browser/flags/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    2,
+    3,
+    79,
+    245
+   ]
+  },
+  {
+   "path": "chrome/browser/flags/android/chrome_feature_list.cc",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    3,
+    53,
+    59,
+    77,
+    80,
+    91,
+    100,
+    109,
+    113,
+    117,
+    129,
+    148,
+    191,
+    252
+   ]
+  },
+  {
+   "path": "chrome/browser/flags/android/chrome_feature_list.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "chrome/browser/flags/android/java/src/org/chromium/chrome/browser/flags/ChromeFeatureList.java",
+   "kind": "content",
+   "hunks": 10,
+   "patch_orders": [
+    3,
+    53,
+    59,
+    77,
+    80,
+    91,
+    100,
+    109,
+    113,
+    117,
+    129,
+    148,
+    191,
+    309,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/glic/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    250,
+    304,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/glic/public/glic_enabling.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/glic/service/glic_instance_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/global_features.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    36
+   ]
+  },
+  {
+   "path": "chrome/browser/history/history_service_factory.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    61
+   ]
+  },
+  {
+   "path": "chrome/browser/history_embeddings/history_embeddings_utils.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/hub/internal/android/java/src/org/chromium/chrome/browser/hub/HubManagerImpl.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    55,
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/importer/profile_writer.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    53
+   ]
+  },
+  {
+   "path": "chrome/browser/language/android/java/res/xml/languages_detailed_preferences.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    36
+   ]
+  },
+  {
+   "path": "chrome/browser/language/android/java/src/org/chromium/chrome/browser/language/AppLocaleUtils.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    16,
+    161
+   ]
+  },
+  {
+   "path": "chrome/browser/language/android/java/src/org/chromium/chrome/browser/language/settings/LanguageSettings.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15,
+    36
+   ]
+  },
+  {
+   "path": "chrome/browser/metrics/chrome_browser_main_extra_parts_metrics.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    300
+   ]
+  },
+  {
+   "path": "chrome/browser/navigation_predictor/preloading_model_keyed_service.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/navigation_predictor/preloading_model_keyed_service_factory.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/net/secure_dns_util.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    85
+   ]
+  },
+  {
+   "path": "chrome/browser/new_tab_page/promos/promo_service.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/offline_pages/android/offline_page_bridge.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/omaha/android/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15,
+    80
+   ]
+  },
+  {
+   "path": "chrome/browser/omaha/android/java/src/org/chromium/chrome/browser/omaha/CromiteUpdateStatusProvider.java",
+   "kind": "file location",
+   "hunks": 0,
+   "patch_orders": [
+    80
+   ],
+   "series_path": "chrome/android/java/src/org/chromium/chrome/browser/omaha/CromiteUpdateStatusProvider.java"
+  },
+  {
+   "path": "chrome/browser/omaha/android/java/src/org/chromium/chrome/browser/omaha/UpdateMenuItemHelper.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    80
+   ],
+   "series_path": "chrome/android/java/src/org/chromium/chrome/browser/omaha/UpdateMenuItemHelper.java",
+   "note": "moved upstream; rename followed by the merge"
+  },
+  {
+   "path": "chrome/browser/omaha/android/java/src/org/chromium/chrome/browser/omaha/inline/BromiteInlineUpdateController.java",
+   "kind": "file location",
+   "hunks": 0,
+   "patch_orders": [
+    80,
+    222
+   ],
+   "series_path": "chrome/android/java/src/org/chromium/chrome/browser/omaha/inline/BromiteInlineUpdateController.java"
+  },
+  {
+   "path": "chrome/browser/optimization_guide/model_validator_keyed_service.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/optimization_guide/optimization_guide_keyed_service.cc",
+   "kind": "content",
+   "hunks": 7,
+   "patch_orders": [
+    137,
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/page_load_metrics/observers/new_tab_page_page_load_metrics_observer.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/page_load_metrics/page_load_metrics_initialize.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/permissions/one_time_permissions_tracker.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    144
+   ]
+  },
+  {
+   "path": "chrome/browser/permissions/one_time_permissions_tracker.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    144
+   ]
+  },
+  {
+   "path": "chrome/browser/policy/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/preferences/android/java/src/org/chromium/chrome/browser/preferences/LegacyChromePreferenceKeys.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    101,
+    110,
+    252
+   ]
+  },
+  {
+   "path": "chrome/browser/profile_resetter/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/profiles/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    37,
+    123,
+    304
+   ]
+  },
+  {
+   "path": "chrome/browser/profiles/chrome_browser_main_extra_parts_profiles.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123,
+    137,
+    143,
+    237,
+    304,
+    325,
+    329,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/profiles/profile_manager.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123,
+    182,
+    257
+   ]
+  },
+  {
+   "path": "chrome/browser/profiles/profile_selections.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/profiles/renderer_updater.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    123
+   ]
+  },
+  {
+   "path": "chrome/browser/push_messaging/push_messaging_service_factory.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "chrome/browser/renderer_context_menu/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    250
+   ]
+  },
+  {
+   "path": "chrome/browser/renderer_preferences_util.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    162,
+    262
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/inspect/inspect.js",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    240
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/new_tab_page/app.html",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    239
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/BUILD.gn",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    262,
+    329
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/autofill_page/autofill_page.html",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_dialog.html",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_dialog.ts",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/clear_browsing_data_dialog/clear_browsing_data_time_picker.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/privacy_page/cookies_page.html",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    262
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/privacy_page/cookies_page.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    60,
+    262
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/privacy_page/privacy_page.html",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    61,
+    162,
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/privacy_page/privacy_page.ts",
+   "kind": "content",
+   "hunks": 6,
+   "patch_orders": [
+    61,
+    162,
+    182
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/privacy_page/security/security_page.html",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/settings.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    329
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/settings_menu/settings_menu.html",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    222,
+    329
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/settings/site_settings/site_settings_mixin.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    206
+   ]
+  },
+  {
+   "path": "chrome/browser/resources/side_panel/read_anything/app/read_anything_toolbar.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    31
+   ]
+  },
+  {
+   "path": "chrome/browser/safe_browsing/client_side_detection_intelligent_scan_delegate_factory.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/segmentation_platform/segmentation_platform_config.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    164
+   ]
+  },
+  {
+   "path": "chrome/browser/settings/android/java/src/org/chromium/chrome/browser/settings/SettingsInTab.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/signin/services/android/java/src/org/chromium/chrome/browser/signin/services/ProfileDataCache.java",
+   "kind": "content",
+   "hunks": 7,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/ssl/chrome_security_blocking_page_factory.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    195
+   ]
+  },
+  {
+   "path": "chrome/browser/storage_access_api/storage_access_grant_permission_context.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    178
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39,
+    118,
+    206,
+    304,
+    325,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/appmenu/internal/java/src/org/chromium/chrome/browser/ui/appmenu/AppMenu.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/edge_to_edge/internal/java/src/org/chromium/chrome/browser/ui/edge_to_edge/EdgeToEdgeControllerImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/edge_to_edge/java/src/org/chromium/chrome/browser/ui/edge_to_edge/EdgeToEdgeUtils.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/extension_actions_bridge.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/extension_actions_bridge.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/extensions_menu_delegate_android.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/java/res/values/dimens.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionActionsBridge.java",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsMenuBridge.java",
+   "kind": "content",
+   "hunks": 14,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/java/src/org/chromium/chrome/browser/ui/extensions/ExtensionsToolbarBridge.java",
+   "kind": "content",
+   "hunks": 10,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/windowing/internal/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/windowing/internal/extension_window_controller_bridge.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/extensions/windowing/internal/extension_window_controller_bridge.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/google_bottom_bar/java/src/org/chromium/chrome/browser/ui/google_bottom_bar/GoogleBottomBarActionsHandler.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    202
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/native_page/java/src/org/chromium/chrome/browser/ui/native_page/NativePage.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    55
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15,
+    17,
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/LocationBar.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/LocationBarCoordinator.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    17,
+    39,
+    110,
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/LocationBarLayout.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/LocationBarMediator.java",
+   "kind": "content",
+   "hunks": 8,
+   "patch_orders": [
+    17,
+    39,
+    55,
+    141
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/OmniboxStub.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/UrlBar.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    141
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/UrlBarMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    244
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/suggestions/AutocompleteController.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/omnibox/java/src/org/chromium/chrome/browser/omnibox/suggestions/AutocompleteMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17,
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/preloading/java/src/org/chromium/chrome/browser/preloading/AndroidPrerenderManager.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/strings/android_chrome_strings.grd",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    3,
+    7,
+    11,
+    36,
+    46,
+    53,
+    54,
+    55,
+    57,
+    61,
+    69,
+    79,
+    80,
+    93,
+    100,
+    101,
+    108,
+    110,
+    112,
+    117,
+    148,
+    162,
+    164,
+    182,
+    191,
+    222,
+    228
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17,
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/res/values-sw600dp/dimens.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/ToolbarLongPressMenuHandler.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    148
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/VoiceToolbarButtonController.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    17
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/extensions/ExtensionActionListMediator.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/extensions/ExtensionsMenuCoordinator.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/extensions/ExtensionsToolbarCoordinator.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/extensions/ExtensionsToolbarCoordinatorImpl.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    330,
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/android/toolbar/java/src/org/chromium/chrome/browser/toolbar/top/ToolbarControlContainer.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110,
+    148,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/autofill/chrome_autofill_client.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    68,
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/browser_command_controller.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    18
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/browser_window/internal/android/java/src/org/chromium/chrome/browser/ui/browser_window/ChromeAndroidTaskImpl.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/customize_chrome/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/omnibox/chrome_omnibox_navigation_observer.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    83
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/prefs/pref_watcher.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    162,
+    262,
+    325
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/side_panel/internal/android/java/src/org/chromium/chrome/browser/ui/side_panel/SidePanelContainerCoordinatorImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    331
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/tab_helpers.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    69,
+    137,
+    143,
+    325,
+    329
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/tabs/tab_strip_model.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    252
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    58,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/cr_components/searchbox/searchbox_handler.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    239,
+    330
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/devtools/devtools_ui_data_source.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    194
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/new_tab_page/new_tab_page_handler.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/new_tab_page/new_tab_page_handler.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/new_tab_page/new_tab_page_ui.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/omnibox_internals/omnibox_internals_page_handler.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ],
+   "series_path": "chrome/browser/ui/webui/omnibox/omnibox_page_handler.cc",
+   "note": "moved upstream; rename followed by the merge"
+  },
+  {
+   "path": "chrome/browser/ui/webui/on_device_internals/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/on_device_internals/on_device_internals_page_handler.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/policy/policy_ui_handler.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    176
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/policy/policy_ui_handler.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    176
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/settings/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39,
+    250
+   ]
+  },
+  {
+   "path": "chrome/browser/ui/webui/settings/settings_localized_strings_provider.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    61,
+    162,
+    182,
+    206,
+    262
+   ]
+  },
+  {
+   "path": "chrome/chrome_paks.gni",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123,
+    325,
+    330
+   ]
+  },
+  {
+   "path": "chrome/common/chrome_switches.cc",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/common/chrome_switches.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "chrome/common/extensions/api/_api_features.json",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    328
+   ]
+  },
+  {
+   "path": "chrome/common/renderer_configuration.mojom",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123
+   ]
+  },
+  {
+   "path": "chrome/renderer/accessibility/read_anything/read_anything_app_controller.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "chrome/renderer/chrome_content_renderer_client.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123,
+    205,
+    217,
+    222,
+    290
+   ]
+  },
+  {
+   "path": "chrome/renderer/chrome_render_thread_observer.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    123
+   ]
+  },
+  {
+   "path": "chrome/test/BUILD.gn",
+   "kind": "content",
+   "hunks": 11,
+   "patch_orders": [
+    36,
+    39,
+    60,
+    137,
+    304,
+    330
+   ]
+  },
+  {
+   "path": "chrome/test/data/webui/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "components/autofill/content/renderer/autofill_agent.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    69
+   ]
+  },
+  {
+   "path": "components/autofill/core/browser/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "components/autofill/core/browser/foundations/autofill_manager.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    68,
+    137
+   ]
+  },
+  {
+   "path": "components/browser_ui/accessibility/android/java/res/xml/accessibility_preferences.xml",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    3,
+    87,
+    110,
+    127,
+    148,
+    191,
+    246,
+    259,
+    273
+   ]
+  },
+  {
+   "path": "components/browser_ui/accessibility/android/java/src/org/chromium/components/browser_ui/accessibility/AccessibilitySettingsDelegate.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    110,
+    148,
+    191
+   ]
+  },
+  {
+   "path": "components/browser_ui/site_settings/android/java/src/org/chromium/components/browser_ui/site_settings/SingleWebsiteSettings.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    144,
+    206,
+    212
+   ]
+  },
+  {
+   "path": "components/browser_ui/site_settings/android/java/src/org/chromium/components/browser_ui/site_settings/SiteSettings.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    206
+   ]
+  },
+  {
+   "path": "components/browser_ui/site_settings/android/java/src/org/chromium/components/browser_ui/site_settings/SiteSettingsCategory.java",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    206
+   ]
+  },
+  {
+   "path": "components/browsing_data/core/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "components/browsing_data/core/browsing_data_utils.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    182
+   ]
+  },
+  {
+   "path": "components/commerce/core/commerce_feature_list.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    176
+   ]
+  },
+  {
+   "path": "components/content_settings/core/browser/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    206
+   ]
+  },
+  {
+   "path": "components/content_settings/core/common/cookie_settings_base.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    178
+   ]
+  },
+  {
+   "path": "components/content_settings/core/common/features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "components/domain_reliability/bake_in_configs.py",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/domain_reliability/monitor.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/embedder_support/content_settings_utils.cc",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    238
+   ]
+  },
+  {
+   "path": "components/embedder_support/user_agent_utils.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    92,
+    121,
+    330
+   ]
+  },
+  {
+   "path": "components/external_intents/android/external_intents_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    116
+   ]
+  },
+  {
+   "path": "components/external_intents/android/java/src/org/chromium/components/external_intents/ExternalNavigationHandler.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15,
+    116
+   ]
+  },
+  {
+   "path": "components/google/core/common/google_util.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/google/core/common/google_util.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/gwp_asan/client/gwp_asan.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    248
+   ]
+  },
+  {
+   "path": "components/history/core/browser/browsing_history_service.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    61
+   ]
+  },
+  {
+   "path": "components/history/core/browser/history_backend.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    61
+   ]
+  },
+  {
+   "path": "components/media_device_salt/media_device_salt_service.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    232
+   ]
+  },
+  {
+   "path": "components/media_router/browser/android/java/src/org/chromium/components/media_router/MediaSink.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "components/media_router/browser/android/java/src/org/chromium/components/media_router/caf/CafMessageHandler.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "components/media_router/browser/android/java/src/org/chromium/components/media_router/caf/remoting/CafExpandedControllerActivity.java",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "components/ntp_tiles/pref_names.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "components/omnibox/browser/autocomplete_classifier.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    321,
+    330
+   ]
+  },
+  {
+   "path": "components/omnibox/browser/autocomplete_controller.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    115,
+    137,
+    222,
+    330
+   ]
+  },
+  {
+   "path": "components/omnibox/common/android/java/src/org/chromium/components/omnibox/OmniboxFeatures.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    15,
+    244
+   ]
+  },
+  {
+   "path": "components/one_time_tokens/android/backend/common/java/src/org/chromium/components/one_time_tokens/backend/OneTimeTokensMetricsRecorder.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "components/page_content_annotations/content/page_category_classifier_bridge_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "components/page_content_annotations/content/page_category_classifier_bridge_impl.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "components/page_load_metrics/google/browser/google_url_util.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/policy/android/java/src/org/chromium/components/policy/EnterpriseInfoImpl.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    245
+   ]
+  },
+  {
+   "path": "components/policy/core/common/policy_merger.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "components/policy/core/common/policy_service_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    176
+   ]
+  },
+  {
+   "path": "components/policy/resources/webui/policy_row.ts",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    176
+   ]
+  },
+  {
+   "path": "components/search_engines/search_engine_choice/search_engine_choice_utils.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    43
+   ]
+  },
+  {
+   "path": "components/search_engines/search_engine_type.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    43
+   ]
+  },
+  {
+   "path": "components/search_provider_logos/logo_service_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    39
+   ]
+  },
+  {
+   "path": "components/segmentation_platform/public/features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    154
+   ]
+  },
+  {
+   "path": "components/signin/public/android/java/src/org/chromium/components/signin/base/AccountCapabilities.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    60
+   ]
+  },
+  {
+   "path": "components/signin/public/base/signin_switches.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "components/signin/public/identity_manager/account_capabilities.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    60
+   ]
+  },
+  {
+   "path": "components/subresource_filter/content/browser/ruleset_service.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    79
+   ]
+  },
+  {
+   "path": "components/subresource_filter/core/browser/subresource_filter_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    79
+   ]
+  },
+  {
+   "path": "components/variations/android/java/src/org/chromium/components/variations/firstrun/VariationsSeedFetcher.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    62,
+    192
+   ]
+  },
+  {
+   "path": "components/viz/service/gl/gpu_service_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "components/webapps/browser/installable/installable_icon_fetcher.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "components/webauthn/android/java/src/org/chromium/components/webauthn/AuthenticatorImpl.java",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    295
+   ]
+  },
+  {
+   "path": "components/webauthn/android/java/src/org/chromium/components/webauthn/WebauthnFeatures.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    295
+   ]
+  },
+  {
+   "path": "components/webauthn/android/webauthn_feature_map.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    295
+   ]
+  },
+  {
+   "path": "components/webauthn/features.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    295
+   ]
+  },
+  {
+   "path": "components/webui/flags/resources/app.css",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "components/webui/flags/resources/app.ts",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "content/browser/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    48,
+    137,
+    281,
+    330
+   ]
+  },
+  {
+   "path": "content/browser/android/selection/selection_popup_controller.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291,
+    330
+   ]
+  },
+  {
+   "path": "content/browser/declarative_performance_observer/declarative_performance_observer.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    122
+   ]
+  },
+  {
+   "path": "content/browser/devtools/devtools_http_handler.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    290
+   ]
+  },
+  {
+   "path": "content/browser/loader/browser_initiated_resource_request.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    139,
+    262
+   ]
+  },
+  {
+   "path": "content/browser/loader/navigation_url_loader_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    324
+   ]
+  },
+  {
+   "path": "content/browser/renderer_host/navigation_controller_android.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    112
+   ]
+  },
+  {
+   "path": "content/browser/renderer_host/navigation_request.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    62,
+    125,
+    162,
+    209
+   ]
+  },
+  {
+   "path": "content/browser/renderer_host/render_frame_host_impl.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    122,
+    128,
+    145,
+    160,
+    198,
+    290,
+    291,
+    320,
+    324
+   ]
+  },
+  {
+   "path": "content/browser/renderer_host/render_widget_host_view_android.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    148,
+    291,
+    330
+   ]
+  },
+  {
+   "path": "content/browser/service_worker/service_worker_context_core.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "content/browser/speech/on_device_speech_recognition_engine_impl.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    36
+   ]
+  },
+  {
+   "path": "content/child/runtime_features.cc",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    48,
+    76,
+    102,
+    119,
+    199,
+    200,
+    222,
+    291,
+    330
+   ]
+  },
+  {
+   "path": "content/public/android/java/src/org/chromium/content/browser/input/ImeAdapterImpl.java",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    309
+   ]
+  },
+  {
+   "path": "content/public/android/java/src/org/chromium/content/browser/sms/SmsVerificationReceiver.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    16
+   ]
+  },
+  {
+   "path": "content/public/browser/content_browser_client.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    60,
+    329
+   ]
+  },
+  {
+   "path": "content/renderer/render_frame_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    125,
+    262
+   ]
+  },
+  {
+   "path": "content/utility/services.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "extensions/buildflags/buildflags.gni",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "extensions/common/extension_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    243,
+    330
+   ]
+  },
+  {
+   "path": "extensions/common/mojom/api_permission_id.mojom",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    328
+   ]
+  },
+  {
+   "path": "gpu/config/gpu_finch_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    200,
+    330
+   ]
+  },
+  {
+   "path": "media/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    253
+   ]
+  },
+  {
+   "path": "media/audio/android/audio_manager_android.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "media/base/media_switches.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3,
+    36,
+    159
+   ]
+  },
+  {
+   "path": "net/base/features.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    3,
+    267,
+    300
+   ]
+  },
+  {
+   "path": "net/base/features.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "net/cert/ev_root_ca_metadata.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    8
+   ]
+  },
+  {
+   "path": "net/cookies/canonical_cookie.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    178
+   ]
+  },
+  {
+   "path": "net/http/http_cache.cc",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    104
+   ]
+  },
+  {
+   "path": "net/http/http_cache.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    104
+   ]
+  },
+  {
+   "path": "net/http/transport_security_state.cc",
+   "kind": "content",
+   "hunks": 8,
+   "patch_orders": [
+    151,
+    188
+   ]
+  },
+  {
+   "path": "net/http/transport_security_state.h",
+   "kind": "content",
+   "hunks": 5,
+   "patch_orders": [
+    188
+   ]
+  },
+  {
+   "path": "sandbox/policy/features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    183
+   ]
+  },
+  {
+   "path": "services/network/cors/cors_url_loader.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    178
+   ]
+  },
+  {
+   "path": "services/network/cors/preflight_cache.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    197
+   ]
+  },
+  {
+   "path": "services/network/network_context.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    39,
+    128,
+    188,
+    193,
+    197,
+    221
+   ]
+  },
+  {
+   "path": "services/network/public/cpp/features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3,
+    256
+   ]
+  },
+  {
+   "path": "services/network/public/cpp/features.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3
+   ]
+  },
+  {
+   "path": "services/network/public/mojom/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    122
+   ]
+  },
+  {
+   "path": "services/webnn/webnn_context_provider_impl.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    137
+   ]
+  },
+  {
+   "path": "skia/features.gni",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "storage/browser/blob/blob_memory_controller.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    218
+   ]
+  },
+  {
+   "path": "storage/browser/blob/blob_url_store_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    160
+   ]
+  },
+  {
+   "path": "storage/browser/blob/blob_url_store_impl.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    160
+   ]
+  },
+  {
+   "path": "storage/browser/quota/quota_device_info_helper.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    218
+   ]
+  },
+  {
+   "path": "third_party/android_deps/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "third_party/android_deps/autorolled/BUILD.gn",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    15
+   ]
+  },
+  {
+   "path": "third_party/blink/common/global_privacy_control/global_privacy_control_util.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    262
+   ]
+  },
+  {
+   "path": "third_party/blink/public/common/widget/device_emulation_params.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    213
+   ]
+  },
+  {
+   "path": "third_party/blink/public/mojom/blob/blob_url_store.mojom",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    160
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/execution_context/execution_context.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94,
+    206,
+    210,
+    312,
+    313
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/fetch/fetch_manager.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    233
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/fileapi/public_url_manager.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    160
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/frame/navigator_ua_data.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    121,
+    140
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/frame/visual_viewport.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/frame/visual_viewport.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/page/page.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    213,
+    309
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/timing/time_clamper.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    288
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/dedicated_worker.cc",
+   "kind": "content",
+   "hunks": 7,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/dedicated_worker.h",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/dedicated_worker_global_scope.cc",
+   "kind": "content",
+   "hunks": 3,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/installed_scripts_manager.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/main_thread_worklet_test.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/core/workers/shared_worker_global_scope.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/csspaint/paint_worklet_global_scope_proxy.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/peerconnection/peer_connection_dependency_factory.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    32,
+    211
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/peerconnection/rtc_rtp_receiver.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    211
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/peerconnection/rtc_rtp_sender.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    211
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/service_worker/service_worker_global_scope.cc",
+   "kind": "content",
+   "hunks": 2,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/service_worker/service_worker_global_scope.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/service_worker/web_service_worker_fetch_context_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    262
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/webaudio/audio_worklet_global_scope_test.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/webaudio/audio_worklet_thread_test.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/modules/worklet/worklet_thread_test_common.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    94
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/platform/loader/fetch/memory_cache.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    156
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/platform/loader/fetch/memory_cache.h",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    156
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/platform/loader/fetch/url_loader/dedicated_or_shared_worker_global_scope_context_impl.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    262
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/platform/runtime_enabled_features.json5",
+   "kind": "content",
+   "hunks": 4,
+   "patch_orders": [
+    48,
+    76,
+    92,
+    102,
+    119,
+    121,
+    128,
+    133,
+    137,
+    156,
+    179,
+    190,
+    201,
+    219,
+    233,
+    235,
+    258,
+    262,
+    283,
+    285,
+    286,
+    291,
+    298,
+    301,
+    313
+   ]
+  },
+  {
+   "path": "third_party/blink/renderer/platform/widget/input/input_handler_proxy.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291,
+    309
+   ]
+  },
+  {
+   "path": "third_party/devtools-frontend/src/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    323
+   ]
+  },
+  {
+   "path": "third_party/devtools-frontend/src/front_end/core/sdk/sdk-meta.ts",
+   "kind": "modify/delete",
+   "hunks": 0,
+   "patch_orders": [
+    247
+   ]
+  },
+  {
+   "path": "tools/metrics/histograms/metadata/extensions/enums.xml",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    324
+   ]
+  },
+  {
+   "path": "ui/android/event_forwarder.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291,
+    309
+   ]
+  },
+  {
+   "path": "ui/android/java/src/org/chromium/ui/base/UiAndroidFeatureList.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291
+   ]
+  },
+  {
+   "path": "ui/android/javatests/src/org/chromium/ui/test/util/UiDisableIfSkipCheck.java",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "ui/android/view_android.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    291
+   ]
+  },
+  {
+   "path": "ui/base/ui_base_features.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    3,
+    186
+   ]
+  },
+  {
+   "path": "ui/webui/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "ui/webui/resources/cr_components/color_change_listener/BUILD.gn",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    330
+   ]
+  },
+  {
+   "path": "v8/src/execution/messages.cc",
+   "kind": "content",
+   "hunks": 1,
+   "patch_orders": [
+    247
+   ]
+  }
+ ]
+}

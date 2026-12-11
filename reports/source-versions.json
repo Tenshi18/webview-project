@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "audit_timestamp_utc": "2026-12-03T21:51:15Z",
+ "original": {
+  "cromite_version": "153.0.8010.37",
+  "cromite_commit": "3724efc6ede3d2d94611c1fe71d1b090ebbb40a7",
+  "cromite_branch": "webview158",
+  "cromite_repository": "https://github.com/Tenshi18/cromite.git",
+  "official_release_tag": "v153.0.8010.37-11507ac1061b5ea227806f5e84db5a57df6ccf6a",
+  "official_release_tag_commit": "49c23e54e61a84486bb6581cccf6d51ada75999b",
+  "relation_to_release": "5 commits after the release tag; they change only .github/ and tools/, not build/. Commit equals uazo/cromite master; no fork-specific commits observed.",
+  "chromium_version": "153.0.8010.37",
+  "chromium_commit": "b75a5a95ea1a1b55bdbfd6d9f42d47be7507fb8b"
+ },
+ "reference_v148": {
+  "cromite_tag": "v148.0.7778.168-cb3baf14f52eb4365d017f640f85310735c19b79",
+  "cromite_commit": "cdf415cc86c8aa17faa26edf51e12f2fd49a274f",
+  "chromium_version": "148.0.7778.168",
+  "chromium_commit": "58ae0c621a34b558c60db5c6209d9dd9063084b7"
+ },
+ "reference_unreleased_port": {
+  "cromite_ref": "origin/next-154",
+  "cromite_commit": "a44e28b8992c99aae7e67478bcdb81b13a724812",
+  "chromium_version": "154.0.8037.49",
+  "chromium_commit": "ba187acfd59909f7d8d4fe0b5e9faa3a71ff0e92",
+  "note": "Commit titles say 'ai-rebased, review needed'. Not a release; not validated."
+ },
+ "target": {
+  "chromium_version": "158.0.8127.92",
+  "chromium_tag": "refs/tags/158.0.8127.92",
+  "chromium_commit": "aa8057651dc34373e52d0a0cefd7904a11b3e130",
+  "channel": "stable",
+  "product": "Android System WebView (com.google.android.webview)",
+  "architecture": "arm64",
+  "pinned_for_stages": [
+   "02",
+   "03",
+   "04"
+  ],
+  "deps_revisions": {
+   "v8": "b601a2347f005e8bfadd32f285df97ffba5cf1bd",
+   "third_party/skia": "3279352fdf1fbbd01a6dd024a52d3f178a6d5f07",
+   "third_party/boringssl/src": "ea9f3a34c3977144c45d272be81842fd891a0bdb",
+   "third_party/devtools-frontend/src": "047c90eca37c7170d826d72245d5df9281989cf3"
+  }
+ },
+ "rollout_snapshot": {
+  "source": "Google VersionHistory API, platform=webview, channel=stable, releases with no end time, read 2026-12-03",
+  "serving": [
+   {
+    "version": "158.0.8127.92",
+    "fraction": 0.995,
+    "since": "2026-12-03T11:44:15Z"
+   },
+   {
+    "version": "158.0.8127.94",
+    "fraction": 0.0025,
+    "since": "2026-12-02T19:42:33Z"
+   },
+   {
+    "version": "159.0.8154.58",
+    "fraction": 0.0025,
+    "since": "2026-12-02T19:42:33Z"
+   }
+  ],
+  "listed_with_zero_fraction": [
+   "158.0.8127.46",
+   "158.0.8127.50",
+   "158.0.8127.93",
+   "159.0.8154.18",
+   "159.0.8154.33"
+  ],
+  "history": [
+   "2026-11-24T18:04Z to 12-01T18:42Z: 157.0.8103.50 about 0.78, 158.0.8127.46 about 0.098, 158.0.8127.92 about 0.01, 158.0.8127.93 0.0025",
+   "2026-12-01T19:05Z to 12-03T11:44Z: 158.0.8127.46 about 0.80, 158.0.8127.51 and .92 about 0.10 each",
+   "from 2026-12-03T11:44Z: 158.0.8127.92 0.995"
+  ],
+  "beta": "160.0.8195.6"
+ },
+ "selection_rationale": [
+  "158 is the milestone Google serves on WebView Stable to essentially the whole rollout; 159 is early stable at 0.25 percent.",
+  "Within 158, .92 holds the 0.995 serving fraction at audit time. .93, named in the task document, was an early-stable build at 0.25 percent and is now at 0.",
+  ".92, .93 and .94 differ only in chrome/VERSION, so the choice among them changes the version string and no code.",
+  ".46 to .92 includes real changes (among them variations seed signature handling, a VariationsService HTTP fallback default and File System Access handle deserialization), so .92 is preferred over the previous majority build."
+ ],
+ "ambiguities": [
+  "The .92 serving entry was under half a day old at audit time; .46 was the majority from 12-01 to 12-03. Server fractions are not installed-base shares.",
+  "Google rolls sibling patch numbers side by side; which one a given device or Android version receives was not established from a primary source.",
+  "159.0.8154.x is likely to become the majority within weeks. The pin stays until the user changes it.",
+  "No Chrome Releases blog post specific to Android WebView 158.0.8127.92 was found; Chrome for Android posts (158.0.8127.107, 159.0.8154.58) are a separate product and were not used to choose the WebView version.",
+  "ARM64 availability of the .92 WebView APK is not independently verified: APKMirror refused automated requests (HTTP 403) and a search result listing .92 did not state the architecture. The VersionHistory API does not break fractions down by architecture."
+ ],
+ "evidence": [
+  {
+   "url": "https://versionhistory.googleapis.com/v1/chrome/platforms/webview/channels/stable/versions/all/releases",
+   "supports": "WebView stable rollout fractions and history",
+   "authority": "primary (Google)"
+  },
+  {
+   "url": "https://chromiumdash.appspot.com/fetch_releases?channel=Stable&platform=Webview",
+   "supports": "WebView releases and Chromium hashes",
+   "authority": "primary (Google)"
+  },
+  {
+   "url": "https://chromiumdash.appspot.com/fetch_version?version=158.0.8127.92",
+   "supports": "chromium and DEPS hashes",
+   "authority": "primary (Google)"
+  },
+  {
+   "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/158.0.8127.92",
+   "supports": "target tag resolves to commit",
+   "authority": "primary (Chromium Gitiles)"
+  },
+  {
+   "url": "https://chromium.googlesource.com/chromium/src/+/refs/tags/153.0.8010.37",
+   "supports": "original tag resolves to commit",
+   "authority": "primary (Chromium Gitiles)"
+  },
+  {
+   "url": "https://github.com/chromium/chromium/tree/158.0.8127.92",
+   "supports": "mirror tag has the same commit",
+   "authority": "primary mirror"
+  },
+  {
+   "url": "https://chromium.googlesource.com/chromium/src/+log/refs/tags/158.0.8127.92..refs/tags/158.0.8127.93",
+   "supports": "VERSION-only difference",
+   "authority": "primary"
+  },
+  {
+   "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update.html",
+   "supports": "Chrome for Android 158.0.8127.107 (not WebView)",
+   "authority": "primary, context only"
+  },
+  {
+   "url": "https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_02017500733.html",
+   "supports": "Chrome for Android 159 early stable (not WebView)",
+   "authority": "primary, context only"
+  },
+  {
+   "url": "https://www.apkmirror.com/apk/google-inc/android-system-webview/android-system-webview-158-0-8127-93-release/",
+   "supports": "APK existence of .93 (search result only)",
+   "authority": "supplementary"
+  },
+  {
+   "url": "https://www.apkmirror.com/?p=10353487",
+   "supports": "search result listing version 158.0.8127.92; architecture not stated",
+   "authority": "supplementary"
+  },
+  {
+   "url": "https://github.com/uazo/cromite/releases",
+   "supports": "latest Cromite release is v153.0.8010.37",
+   "authority": "primary (Cromite)"
+  },
+  {
+   "url": "https://github.com/uazo/cromite/issues/3142",
+   "supports": "automated new-version notice for Windows 159.0.8154.34; not WebView",
+   "authority": "context only"
+  }
+ ],
+ "verification_status": {
+  "original_chromium_commit": "verified (Gitiles, ChromiumDash, GitHub mirror)",
+  "target_chromium_commit": "verified (Gitiles, ChromiumDash, GitHub mirror)",
+  "v148_reference": "verified (local Cromite tag; Gitiles and GitHub mirror)",
+  "target_stable_channel": "verified (VersionHistory API)",
+  "target_arm64_apk": "not independently verified",
+  "overall": "pinned"
+ }
+}
