@@ -1,5 +1,8 @@
 # webview project
 
+[![Total Downloads](https://img.shields.io/github/downloads/Tenshi18/webview-project/total)](https://github.com/Tenshi18/webview-project/releases)
+[![GitHub Repo Stars](https://img.shields.io/github/stars/Tenshi18/webview-project)](https://github.com/Tenshi18/webview-project/stargazers)
+
 Builds an Android System WebView from [Cromite](https://github.com/uazo/cromite) on Chromium 158.0.8127.92 (arm64). Upstream Cromite ships a 153 patch series. This project ports that series to 158 and adds fixes for WebView crashes found in the field.
 
 The WebView builds as `org.cromite.webview`. It installs next to the ROM's own WebView and is
@@ -185,11 +188,36 @@ The porting scripts work on a sparse tree that contains only the files the serie
 
 ## Contributing
 
-See [`AGENTS.md`](AGENTS.md). In short: keep the submodule structure intact, commit patch changes inside `cromite/` and orchestration changes in the parent, and never commit Chromium sources, build outputs or signing keys.
+Testing on more devices helps the most. If you run this WebView, feel free to [open an issue](https://github.com/Tenshi18/webview-project/issues) for crashes, broken pages or apps, or fingerprinting checks that don't behave as expected. Reports that something works are welcome too.
+
+A useful bug report includes:
+- the device, Android version and ROM
+- the WebView version (*Settings → Apps → Cromite WebView*)
+- the app or page where it happens, and the steps to reproduce it
+- for crashes, a logcat excerpt around the crash (`adb logcat -b crash`)
+
+Patch changes go to the Cromite fork, [Tenshi18/cromite](https://github.com/Tenshi18/cromite)
+(branch `webview158`). Orchestration, scripts and reports go to this repository. See
+[`AGENTS.md`](AGENTS.md) for the repository rules. In short: keep the submodule structure
+intact, and never commit Chromium sources, build outputs or signing keys.
 
 ## Credits
 
 Built on [Cromite](https://github.com/uazo/cromite) by uazo and contributors, which draws on Bromite and ungoogled-chromium.
+
+---
+## Donations
+
+This project costs money to keep up. Each build needs a rented server for several hours, and porting to each new Chromium milestone is done with a $20/month proprietary coding LLM subscription. If the WebView is useful to you, you can support it here:
+
+![Keep WebView patched](https://img.shields.io/badge/Card%2FCrypto-nakopay-orange?style=for-the-badge&link=https%3A%2F%2Fwww.nakopay.com%2Fl%2Fplink_cmqjyv1dtbc)
+
+You can pay with BTC, LTC, cards, Apple Pay or Google Pay.
+
+Donations go to this project's maintainer, not to the Cromite project. To support Cromite
+itself, see [uazo/cromite#donate](https://github.com/uazo/cromite#donate).
+
+---
 
 ## License
 
