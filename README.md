@@ -210,7 +210,7 @@ Built on [Cromite](https://github.com/uazo/cromite) by uazo and contributors, wh
 
 This project costs money to keep up. Each build needs a rented server for several hours, and porting to each new Chromium milestone is done with a $20/month proprietary coding LLM subscription. If the WebView is useful to you, you can support it here:
 
-![Keep WebView patched](https://img.shields.io/badge/Card%2FCrypto-nakopay-orange?style=for-the-badge&link=https%3A%2F%2Fwww.nakopay.com%2Fl%2Fplink_cmqjyv1dtbc)
+[![Keep WebView patched](https://img.shields.io/badge/Card%2FCrypto-nakopay-orange?style=for-the-badge&link=https%3A%2F%2Fwww.nakopay.com%2Fl%2Fplink_cmqjyv1dtbc)](https://www.nakopay.com/l/plink_cmqjyv1dtbc)
 
 You can pay with BTC, LTC, cards, Apple Pay or Google Pay.
 
